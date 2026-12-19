@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050a12">
+<title>STARK // Personal Interface</title>
+<style>
+:root{--cyan:#35e7ff;--blue:#087cff;--bg:#050a12;--muted:#8ca9bd;--line:rgba(53,231,255,.24)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 70% 15%,#102b42 0%,#07121e 35%,var(--bg) 72%);color:#e8faff;font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(rgba(53,231,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(53,231,255,.035) 1px,transparent 1px);background-size:38px 38px;mask-image:linear-gradient(to bottom,black,transparent 85%);z-index:-1}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 7%;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(5,10,18,.82);backdrop-filter:blur(12px);z-index:10}
+.logo{font-weight:800;letter-spacing:3px;color:var(--cyan);font-size:14px}
+nav{display:flex;gap:25px}nav a{color:#b6d5e3;text-decoration:none;font-size:12px;letter-spacing:1px}nav a:hover{color:var(--cyan)}
+.hero{min-height:82vh;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px;padding:70px 9%}
+.kicker{color:var(--cyan);font-size:12px;letter-spacing:4px}
+h1{font-size:clamp(40px,7vw,82px);line-height:.98;margin:18px 0;font-weight:900;letter-spacing:-3px}
+h1 span{color:var(--cyan);text-shadow:0 0 22px #35e7ff66}
+.hero p{max-width:550px;color:#a8c1d1;line-height:1.8;font-size:16px}
+.actions{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.btn{padding:13px 20px;border:1px solid var(--cyan);color:var(--cyan);text-decoration:none;font-size:12px;letter-spacing:1px;background:rgba(53,231,255,.06);transition:.2s}
+.btn.primary{background:var(--cyan);color:#031018;font-weight:bold}.btn:hover{box-shadow:0 0 22px #35e7ff44;transform:translateY(-2px)}
+.arc{width:min(330px,75vw);aspect-ratio:1;border-radius:50%;margin:auto;position:relative;border:1px solid #35e7ff66;display:grid;place-items:center;box-shadow:0 0 45px #087cff22,inset 0 0 40px #087cff22}
+.arc:before,.arc:after{content:"";position:absolute;border-radius:50%;border:1px dashed #35e7ff55;inset:12%;animation:spin 24s linear infinite}
+.arc:after{inset:26%;border-style:solid;animation:spin 16s linear infinite reverse}
+.core{width:35%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#d9ffff 0%,#35e7ff 22%,#087cff 48%,#041b33 72%);box-shadow:0 0 35px #35e7ff,0 0 85px #087cff66}
+@keyframes spin{to{transform:rotate(360deg)}}
+section{padding:65px 9%;border-top:1px solid var(--line)}
+.section-title{font-size:25px;letter-spacing:2px;margin:0 0 12px}.section-title span{color:var(--cyan)}
+.sub{color:var(--muted);font-size:13px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.panel{border:1px solid var(--line);background:linear-gradient(145deg,rgba(12,32,48,.78),rgba(4,12,22,.75));padding:24px;min-height:155px}
+.panel small{color:var(--cyan);letter-spacing:2px}.panel h3{margin:14px 0 8px;font-size:17px}.panel p{color:var(--muted);font-size:13px;line-height:1.7}
+.status{display:flex;align-items:center;gap:8px;color:#8affc1;font-size:11px;letter-spacing:2px}.dot{width:7px;height:7px;border-radius:50%;background:#8affc1;box-shadow:0 0 10px #8affc1}
+footer{padding:25px 9%;display:flex;justify-content:space-between;gap:15px;color:#68889c;font-size:11px;letter-spacing:1px;border-top:1px solid var(--line)}
+@media(max-width:700px){header{padding:18px 5%}nav{gap:12px}nav a{font-size:10px}.hero{grid-template-columns:1fr;padding:55px 7%;text-align:center}.hero p{margin:auto}.actions{justify-content:center}.arc{width:230px}.grid{grid-template-columns:1fr}section{padding:50px 7%}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">GATHAN // PERSONAL SYSTEM</div>
+  <nav><a href="#about">PROFILE</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a></nav>
+</header>
+<main>
+<section class="hero" style="border:0">
+  <div>
+    <div class="kicker">PERSONAL INTERFACE // ONLINE</div>
+    <h1>WELCOME TO<br><span>MY WORLD.</span></h1>
+    <p>Sebuah ruang digital pribadi dengan inspirasi teknologi masa depan. Profil, ide, karya, dan perjalanan saya—dalam satu interface bergaya Stark.</p>
+    <div class="actions"><a class="btn primary" href="#about">EXPLORE SYSTEM</a><a class="btn" href="#contact">CONNECT</a></div>
+  </div>
+  <div class="arc" aria-label="Animated futuristic reactor"><div class="core"></div></div>
+</section>
+<section id="about">
+  <div class="kicker">01 // IDENTITY</div>
+  <h2 class="section-title">PERSONAL <span>PROFILE</span></h2>
+  <p class="sub">Gathan Ardiansyah · Content Creator<br>Selamat datang di pusat informasi pribadi saya. Bagian ini bisa dikembangkan menjadi bio, pengalaman, keahlian, dan pencapaian.</p>
+  <div class="grid">
+    <div class="panel"><small>01 / CREATIVE</small><h3>Content & Ideas</h3><p>Ruang untuk ide kreatif, konten, visual, dan karya digital.</p></div>
+    <div class="panel"><small>02 / TECHNOLOGY</small><h3>Future Mindset</h3><p>Eksplorasi teknologi, AI, desain interface, dan inovasi.</p></div>
+    <div class="panel"><small>03 / PERSONAL</small><h3>My Journey</h3><p>Perjalanan, target, dan cerita yang ingin saya bagikan.</p></div>
+  </div>
+</section>
+<section id="projects">
+  <div class="kicker">02 // ARCHIVE</div>
+  <h2 class="section-title">PROJECT <span>DATABASE</span></h2>
+  <p class="sub">Area showcase untuk proyek dan portfolio. Kartu ini bisa diganti dengan karya asli, gambar, video, atau tautan.</p>
+  <div class="grid">
+    <div class="panel"><small>PROJECT / 001</small><h3>Creative Studio</h3><p>Visual design, branding, dan produksi konten.</p></div>
+    <div class="panel"><small>PROJECT / 002</small><h3>Digital Experiments</h3><p>Eksperimen interface dan teknologi futuristik.</p></div>
+    <div class="panel"><small>PROJECT / 003</small><h3>Coming Soon</h3><p>Proyek berikutnya sedang dalam pengembangan.</p></div>
+  </div>
+</section>
+<section id="contact">
+  <div class="kicker">03 // COMMUNICATION</div>
+  <h2 class="section-title">ESTABLISH <span>CONTACT</span></h2>
+  <p class="sub">Tambahkan email, Instagram, YouTube, atau tautan lain di sini.</p>
+  <div class="status"><span class="dot"></span> SYSTEM READY — PERSONAL SITE PROTOTYPE</div>
+</section>
+</main>
+<footer><span>GATHAN ARDIANSYAH // PERSONAL INTERFACE</span><span>INSPIRED BY FUTURE TECHNOLOGY · NOT AN OFFICIAL STARK PRODUCT</span></footer>
+</body>
+</html>
